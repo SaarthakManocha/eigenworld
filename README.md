@@ -61,7 +61,7 @@ Signal trajectory:
 
 ```bash
 # Clone the repository
-git clone https://github.com/YOUR_USERNAME/eigenworld.git
+git clone https://github.com/SaarthakManocha/eigenworld.git
 cd eigenworld
 
 # Create virtual environment
