@@ -1,0 +1,30 @@
+# EIGENWORLD — Python dependencies
+# Install: pip install -r requirements.txt
+# Python: 3.11 (see .python-version)
+
+# Mathematical backbone
+numpy==1.26.4
+scipy==1.17.1
+
+# Machine learning — DO NOT UPGRADE (giotto-tda pinned to this version)
+scikit-learn==1.3.2
+
+# Layer 3: Persistent Homology
+giotto-tda==0.6.2
+
+# Manifold geometry
+geomstats==2.8.0
+
+# Data and visualization
+pandas==3.0.3
+matplotlib==3.10.9
+
+# Data download
+yfinance==1.3.0
+
+# API layer (Phase 6)
+fastapi==0.136.1
+uvicorn>=0.30.0
+
+# Development
+jupyter==1.1.1
